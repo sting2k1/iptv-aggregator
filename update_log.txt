@@ -1,14 +1,13 @@
-下载时间: 2026-12-22 10:28:22
-成功: bestfan.m3u 有更新 (84821 字节)
-成功: CCSH.m3u 有更新 (1496437 字节)
-下载完成时间: 2026-12-22 10:28:23
-成功: 5, 失败: 1, 变化: 2
+下载时间: 2026-12-22 17:41:43
+成功: alantang1977.m3u 有更新 (397243 字节)
+下载完成时间: 2026-12-22 17:41:44
+成功: 5, 失败: 1, 变化: 1
 
 文件列表:
 total 3.7M
--rw-r--r-- 1 runner runner 1.5M Dec 22 10:28 CCSH.m3u
--rw-r--r-- 1 runner runner 576K Dec 22 10:28 Free-TV.m3u
--rw-r--r-- 1 runner runner 1.3M Dec 22 10:28 aceracom_iptv.m3u
--rw-r--r-- 1 runner runner 392K Dec 22 10:28 alantang1977.m3u
--rw-r--r-- 1 runner runner  83K Dec 22 10:28 bestfan.m3u
--rw-r--r-- 1 runner runner  880 Dec 22 10:28 kimwang1978.m3u
+-rw-r--r-- 1 runner runner 1.5M Dec 22 17:41 CCSH.m3u
+-rw-r--r-- 1 runner runner 576K Dec 22 17:41 Free-TV.m3u
+-rw-r--r-- 1 runner runner 1.3M Dec 22 17:41 aceracom_iptv.m3u
+-rw-r--r-- 1 runner runner 388K Dec 22 17:41 alantang1977.m3u
+-rw-r--r-- 1 runner runner  83K Dec 22 17:41 bestfan.m3u
+-rw-r--r-- 1 runner runner  880 Dec 22 17:41 kimwang1978.m3u
