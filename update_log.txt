@@ -1,13 +1,24 @@
-下载时间: 2026-12-27 11:26:53
-成功: CCSH.m3u 有更新 (1399506 字节)
-下载完成时间: 2026-12-27 11:26:54
-成功: 5, 失败: 1, 变化: 1
+下载时间: 2026-12-27 19:53:41
+成功: plex_us.m3u 新文件 (337415 字节)
+成功: plutotv_us.m3u 新文件 (141922 字节)
+成功: ruko_all.m3u 新文件 (121000 字节)
+成功: samsungtvplus_us.m3u 新文件 (178749 字节)
+成功: tubi_playlist.m3u 新文件 (51516 字节)
+成功: united_states.m3u 新文件 (52646 字节)
+下载完成时间: 2026-12-27 19:53:42
+成功: 10, 失败: 1, 变化: 6
 
 文件列表:
-total 3.6M
--rw-r--r-- 1 runner runner 1.4M Dec 27 11:26 CCSH.m3u
--rw-r--r-- 1 runner runner 576K Dec 27 11:26 Free-TV.m3u
--rw-r--r-- 1 runner runner 1.3M Dec 27 11:26 aceracom_iptv.m3u
--rw-r--r-- 1 runner runner 390K Dec 27 11:26 alantang1977.m3u
--rw-r--r-- 1 runner runner  85K Dec 27 11:26 bestfan.m3u
--rw-r--r-- 1 runner runner  880 Dec 27 11:26 kimwang1978.m3u
+total 4.5M
+-rw-r--r-- 1 runner runner 1.4M Dec 27 19:53 CCSH.m3u
+-rw-r--r-- 1 runner runner 576K Dec 27 19:53 Free-TV.m3u
+-rw-r--r-- 1 runner runner 1.3M Dec 27 19:53 aceracom_iptv.m3u
+-rw-r--r-- 1 runner runner 390K Dec 27 19:53 alantang1977.m3u
+-rw-r--r-- 1 runner runner  85K Dec 27 19:53 bestfan.m3u
+-rw-r--r-- 1 runner runner  880 Dec 27 19:53 kimwang1978.m3u
+-rw-r--r-- 1 runner runner 330K Dec 27 19:53 plex_us.m3u
+-rw-r--r-- 1 runner runner 139K Dec 27 19:53 plutotv_us.m3u
+-rw-r--r-- 1 runner runner 119K Dec 27 19:53 ruko_all.m3u
+-rw-r--r-- 1 runner runner 175K Dec 27 19:53 samsungtvplus_us.m3u
+-rw-r--r-- 1 runner runner  51K Dec 27 19:53 tubi_playlist.m3u
+-rw-r--r-- 1 runner runner  52K Dec 27 19:53 united_states.m3u
