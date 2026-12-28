@@ -19,6 +19,10 @@
     {
       "name": "adultplay.m3u",
       "url": "https://raw.githubusercontent.com/kirill-tv/my-list-adult/refs/heads/main/playlist1.m3u"
+    },
+    {
+      "name": "adultplay1.m3u",
+      "url": "https://raw.githubusercontent.com/MercuryZz/IPTVN/main/Adult.m3u"
     }
   ]
 }
