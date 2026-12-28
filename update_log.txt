@@ -1,13 +1,13 @@
-下载时间: 2026-12-28 10:47:30
-成功: adultplay1.m3u 新文件 (121809 字节)
-下载完成时间: 2026-12-28 10:47:35
-成功: 5, 失败: 1, 变化: 1
+下载时间: 2026-12-28 18:37:23
+成功: alantang1977.m3u 有更新 (392028 字节)
+下载完成时间: 2026-12-28 18:37:24
+成功: 6, 失败: 0, 变化: 1
 
 文件列表:
 total 2.7M
--rw-r--r-- 1 runner runner 1.4M Dec 28 10:47 CCSH.m3u
--rw-r--r-- 1 runner runner 576K Dec 28 10:47 Free-TV.m3u
--rw-r--r-- 1 runner runner 132K Dec 28 10:47 adultplay.m3u
--rw-r--r-- 1 runner runner 119K Dec 28 10:47 adultplay1.m3u
--rw-r--r-- 1 runner runner 390K Dec 28 10:47 alantang1977.m3u
--rw-r--r-- 1 runner runner  85K Dec 28 10:47 bestfan.m3u
+-rw-r--r-- 1 runner runner 1.4M Dec 28 18:37 CCSH.m3u
+-rw-r--r-- 1 runner runner 576K Dec 28 18:37 Free-TV.m3u
+-rw-r--r-- 1 runner runner 132K Dec 28 18:37 adultplay.m3u
+-rw-r--r-- 1 runner runner 119K Dec 28 18:37 adultplay1.m3u
+-rw-r--r-- 1 runner runner 383K Dec 28 18:37 alantang1977.m3u
+-rw-r--r-- 1 runner runner  85K Dec 28 18:37 bestfan.m3u
