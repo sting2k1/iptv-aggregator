@@ -1,13 +1,13 @@
-下载时间: 2026-12-30 05:39:30
-成功: bestfan.m3u 有更新 (88315 字节)
-下载完成时间: 2026-12-30 05:39:31
+下载时间: 2026-12-30 12:09:46
+成功: CCSH.m3u 有更新 (1393475 字节)
+下载完成时间: 2026-12-30 12:09:48
 成功: 6, 失败: 0, 变化: 1
 
 文件列表:
 total 2.7M
--rw-r--r-- 1 runner runner 1.4M Dec 30 05:39 CCSH.m3u
--rw-r--r-- 1 runner runner 576K Dec 30 05:39 Free-TV.m3u
--rw-r--r-- 1 runner runner 132K Dec 30 05:39 adultplay.m3u
--rw-r--r-- 1 runner runner 119K Dec 30 05:39 adultplay1.m3u
--rw-r--r-- 1 runner runner 383K Dec 30 05:39 alantang1977.m3u
--rw-r--r-- 1 runner runner  87K Dec 30 05:39 bestfan.m3u
+-rw-r--r-- 1 runner runner 1.4M Dec 30 12:09 CCSH.m3u
+-rw-r--r-- 1 runner runner 576K Dec 30 12:09 Free-TV.m3u
+-rw-r--r-- 1 runner runner 132K Dec 30 12:09 adultplay.m3u
+-rw-r--r-- 1 runner runner 119K Dec 30 12:09 adultplay1.m3u
+-rw-r--r-- 1 runner runner 383K Dec 30 12:09 alantang1977.m3u
+-rw-r--r-- 1 runner runner  87K Dec 30 12:09 bestfan.m3u
